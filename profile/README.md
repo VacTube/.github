@@ -1,72 +1,43 @@
-# >‹ VacTube
+# ðŸ¦‹ VacTube
 
 ## Debugging Since 1947
 
-> *In 1947, Grace Hopper found the first computer bug - literally a moth trapped in a relay of Harvard's Mark II computer. 77 years later, we're using AI to automatically find and squash bugs in your applications.*
+> *In 1947, Grace Hopper found the first computer bug - literally a moth trapped in a relay of Harvard's Mark II computer.*
 
-## What is VacTube?
+## What We're Building
 
-VacTube is an AI-powered test automation tool that takes control of your computer to test web applications automatically. Instead of writing test scripts or clicking through the same flows repeatedly, VacTube watches you test once, learns your patterns, and then repeats them autonomously while finding edge cases you didn't think of.
+Something that watches. Something that learns. Something that tests while you sleep.
 
-### How It Works
+### The Problem
 
-1. **Record** - VacTube watches as you test your application
-2. **Learn** - AI vision understands what you're testing and why
-3. **Replay** - Automatically repeats your tests with variations
-4. **Report** - Explains failures in plain English
+Every developer knows the pain:
+- Click through the same test flow for the 100th time
+- Write brittle Selenium scripts that break tomorrow  
+- Miss bugs because manual testing is mind-numbing
+- Pay enterprise prices for tools that don't understand you
+
+### The Vision
 
 ```bash
-# Install VacTube CLI
-npm install -g vactube
-
-# Start recording a test
-vactube record
-
-# Run your tests
-vactube run
-
-# Watch it find bugs while you ship features
 vactube watch
 ```
 
-## Why VacTube?
-
-- **No Code Required** - Test by showing, not coding
-- **AI-Powered** - Uses computer vision to understand your UI
-- **Cross-Browser** - Works with Chrome, Safari, Firefox, and more
-- **Developer-Friendly** - CLI-first, integrates with your workflow
-- **Actually Sees** - Screenshots + AI vision = real visual testing
+That's it. That's the command.
 
 ## The Story Behind the Name
 
-VacTube is named after the vacuum tubes of early computers where Grace Hopper found that famous moth. Just as vacuum tubes were essential to early computing, and that moth led to the term "debugging," VacTube represents the evolution of testing - from manual moth-hunting to AI-powered automation.
+VacTube honors the vacuum tubes where Grace Hopper found that famous moth. The first bug. The origin of debugging.
 
-## Get Early Access
+Now, 77 years later, we're building something new.
 
-Join the waitlist at [vactube.ai](https://vactube.ai) to be among the first to try VacTube when we launch in February 2025.
+## One More Thing
 
-## Built for Developers, by a Developer
-
-VacTube is built by someone who's tired of:
-- Writing Selenium scripts that break with every UI change
-- Manually clicking through the same test flows
-- Missing bugs because manual testing is mind-numbing
-- Expensive enterprise tools that don't understand developers
-
-## Open Source Philosophy
-
-The core VacTube engine will be open source. We believe testing tools should be accessible to everyone. The paid version will include cloud runs, team features, and priority support.
-
-## Connect With Us
-
-- < Website: [vactube.ai](https://vactube.ai)
-- =& Twitter: [@vactubeai](https://twitter.com/vactubeai) (coming soon)
-- =ç Email: hello@vactube.ai
+The moth was just the beginning.
 
 ---
 
-*"We found the moth. Now let AI find yours."*
+ðŸ¦‹ [vactube.ai](https://vactube.ai)
 
 ---
 
-**Coming February 2025** | Built with d for the developer community
+*"We found the moth."*
