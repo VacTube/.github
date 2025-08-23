@@ -1,43 +1,19 @@
 # 🦋 VacTube
 
-## Debugging Since 1947
+## Testing That Never Sleeps
 
-> *In 1947, Grace Hopper found the first computer bug - literally a moth trapped in a relay of Harvard's Mark II computer.*
+> *Software should improve while you rest, not wait for you to click the same buttons again.*
 
 ## What We're Building
 
-Something that watches. Something that learns. Something that tests while you sleep.
+An intelligent observer.  
+A relentless learner.  
+A test runner that doesn’t burn out.
 
 ### The Problem
 
 Every developer knows the pain:
-- Click through the same test flow for the 100th time
-- Write brittle Selenium scripts that break tomorrow  
-- Miss bugs because manual testing is mind-numbing
-- Pay enterprise prices for tools that don't understand you
-
-### The Vision
-
-```bash
-vactube watch
-```
-
-That's it. That's the command.
-
-## The Story Behind the Name
-
-VacTube honors the vacuum tubes where Grace Hopper found that famous moth. The first bug. The origin of debugging.
-
-Now, 77 years later, we're building something new.
-
-## One More Thing
-
-The moth was just the beginning.
-
----
-
-🦋 [vactube.ai](https://vactube.ai)
-
----
-
-*"We found the moth."*
+- Clicking through the same flows over and over  
+- Writing brittle scripts that collapse on the next UI change  
+- Missing critical bugs because repetition numbs attention  
+- Paying enterprise prices for tools that feel stuck in 2005  
